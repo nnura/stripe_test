@@ -1,0 +1,23 @@
+# Build output
+build/
+
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/.last_build_id
+
+# Android
+android/.gradle/
+android/captures/
+android/local.properties
+
+# Misc
+.DS_Store
+*.log

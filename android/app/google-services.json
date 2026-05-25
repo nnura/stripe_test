@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "828437625049",
+    "project_id": "customerapp-2d7be",
+    "storage_bucket": "customerapp-2d7be.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:828437625049:android:8b676a7b7ddda70b2d26c8",
+        "android_client_info": {
+          "package_name": "com.example.admin_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAWUlz8OmV49wz8r7YI5ll4vcULKPMlD2o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:828437625049:android:41f4830f7cb164142d26c8",
+        "android_client_info": {
+          "package_name": "com.foodBot.customer_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAWUlz8OmV49wz8r7YI5ll4vcULKPMlD2o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

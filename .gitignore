@@ -1,6 +1,9 @@
 # Build output
 build/
 
+# Node
+functions/node_modules/
+
 # Flutter/Dart
 .dart_tool/
 .flutter-plugins
